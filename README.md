@@ -9,6 +9,7 @@ This is a comprehensive mobile application developed to digitize the data collec
 ## 🎥 App Preview
 
 [![Watch the Review Video](https://img.youtube.com/vi/mTv2kQFaeC0/0.jpg)](https://www.youtube.com/watch?v=mTv2kQFaeC0)
+
 *Click the image above to watch the app in action.*
 
 ## Key Features
