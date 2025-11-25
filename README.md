@@ -38,8 +38,8 @@ This is a comprehensive mobile application developed to digitize the data collec
 ## Development Journey
 
 This project was a significant milestone in my freelance career, involving:
-**Client Communication:** Translating specific sports rules into software logic.
-**Full Lifecycle Management:** From initial UI/UX design to configuring production builds and handling store submissions.
+* **Client Communication:** Translating specific sports rules into software logic.
+* **Full Lifecycle Management:** From initial UI/UX design to configuring production builds and handling store submissions.
 
 ---
 
